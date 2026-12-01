@@ -15,7 +15,7 @@
     "export:csv:all": "npm run export:csv:act2 && npm run export:csv:act3"
   },
   "dependencies": {
-    "ajv": "^8.17.1",
+    "ajv": "^8.18.0",
     "framer-motion": "^12.34.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
@@ -29,10 +29,67 @@
     "@vitejs/plugin-react": "^5.1.4",
     "autoprefixer": "^10.4.24",
     "jsdom": "^28.0.0",
-    "postcss": "^8.5.6",
+    "postcss": "^8.5.23",
     "tailwindcss": "^3.4.17",
     "typescript": "^5.9.3",
-    "vite": "^7.3.1",
-    "vitest": "^4.0.18"
+    "vite": "^7.3.7",
+    "vitest": "^4.1.11"
+  },
+  "overrides": {
+    "css-tree@3": {
+      "source-map-js@1": "^1.2.2"
+    },
+    "browserslist@4": {
+      "baseline-browser-mapping@2": "^2.11.0"
+    },
+    "@babel/helper-compilation-targets@7": {
+      "browserslist@4": "^4.28.7"
+    },
+    "postcss-nested@6": {
+      "postcss-selector-parser@6": "^6.1.5"
+    },
+    "anymatch@3": {
+      "picomatch@2": "^2.3.2"
+    },
+    "micromatch@4": {
+      "picomatch@2": "^2.3.2"
+    },
+    "readdirp@3": {
+      "picomatch@2": "^2.3.2"
+    },
+    "tinyglobby@0.2": {
+      "picomatch@4": "^4.0.4"
+    },
+    "jsdom": {
+      "undici@7": "^7.30.1"
+    },
+    "ajv": {
+      "fast-uri@3": "^3.1.9"
+    },
+    "vitest": {
+      "@vitest/mocker@4": "^4.1.12",
+      "vite@7": "^7.3.7",
+      "picomatch@4": "^4.0.4"
+    },
+    "postcss": {
+      "source-map-js@1": "^1.2.2",
+      "nanoid@3": "^3.3.18"
+    },
+    "autoprefixer": {
+      "browserslist@4": "^4.28.7"
+    },
+    "tailwindcss": {
+      "postcss-selector-parser@6": "^6.1.5",
+      "postcss@8": "^8.5.23"
+    },
+    "vite": {
+      "postcss@8": "^8.5.23",
+      "picomatch@4": "^4.0.4",
+      "rollup@4": "^4.59.0",
+      "esbuild": "^0.28.1"
+    },
+    "@vitejs/plugin-react": {
+      "@babel/core@7": "^7.29.6"
+    }
   }
 }
